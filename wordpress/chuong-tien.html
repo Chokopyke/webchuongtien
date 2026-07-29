@@ -1,0 +1,436 @@
+<!-- =========================================================
+  CHƯƠNG TIẾN GRANITE — Demo 2 (bản tách cho WordPress/Flatsome)
+  Dán toàn bộ nội dung file này vào:
+  - UX Builder > phần tử "HTML", hoặc
+  - Block "Custom HTML" của Gutenberg
+  Yêu cầu: đã nạp chuong-tien.css + chuong-tien.js (xem HUONG-DAN.md)
+  Toàn bộ markup nằm trong <div id="ctg"> để không xung đột theme.
+========================================================= -->
+<div id="ctg">
+
+<!-- Preloader (có thể xoá cả khối này nếu không muốn màn hình chờ) -->
+<div id="loader">
+  <div class="curtain top"></div>
+  <div class="curtain bot"></div>
+  <div class="pct" id="pct">0</div>
+  <div class="tag">Chương Tiến Granite</div>
+</div>
+
+<div id="progress"></div>
+
+<!-- Header riêng của demo.
+     Nếu muốn dùng header của Flatsome: xoá khối <header id="hd"> và <div class="m-nav">,
+     đồng thời dùng template trang bình thường thay vì "Blank". -->
+<header id="hd">
+  <a href="#top" class="brand">
+    <span class="brand-mark">CT</span>
+    <span>Chương Tiến<small>Granite Studio</small></span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#gioi-thieu" data-txt="Giới thiệu"><i>Giới thiệu</i></a></li>
+    <li><a href="#dich-vu" data-txt="Dịch vụ"><i>Dịch vụ</i></a></li>
+    <li><a href="#bo-suu-tap" data-txt="Bộ sưu tập"><i>Bộ sưu tập</i></a></li>
+    <li><a href="#du-an" data-txt="Dự án"><i>Dự án</i></a></li>
+    <li><a href="#lien-he" data-txt="Liên hệ"><i>Liên hệ</i></a></li>
+  </ul>
+  <a href="#lien-he" class="pill magnetic"><span>Báo giá ngay</span>
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>
+  </a>
+  <button class="menu-btn" id="mBtn" aria-label="Menu"><i></i><i></i><i></i></button>
+</header>
+
+<div class="m-nav" id="mNav">
+  <a href="#gioi-thieu" style="transition-delay:.12s">Giới thiệu <span>→</span></a>
+  <a href="#dich-vu" style="transition-delay:.18s">Dịch vụ <span>→</span></a>
+  <a href="#bo-suu-tap" style="transition-delay:.24s">Bộ sưu tập <span>→</span></a>
+  <a href="#du-an" style="transition-delay:.3s">Dự án <span>→</span></a>
+  <a href="#lien-he" style="transition-delay:.36s">Liên hệ <span>→</span></a>
+</div>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="top">
+  <div class="hero-left">
+    <div class="eyebrow">Xưởng đá granite · Từ 2011</div>
+    <h1>
+      <span class="row"><span>Đá granite</span></span>
+      <span class="row"><span><span class="hollow">tự nhiên,</span></span></span>
+      <span class="row"><span>chuẩn <span class="grn">kiến trúc.</span></span></span>
+    </h1>
+    <p class="sub">Chương Tiến cung cấp, chế tác và lắp đặt đá granite nguyên khối cho biệt thự, khách sạn và công trình thương mại — chính xác đến từng milimét.</p>
+    <div class="hero-actions">
+      <a href="#lien-he" class="pill magnetic"><span>Nhận báo giá 24h</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>
+      </a>
+      <a href="#bo-suu-tap" class="link-arrow"><span class="circ">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </span>Xem bộ sưu tập</a>
+    </div>
+    <div class="hero-meta">
+      <div class="hm"><b><span class="cnt-up" data-t="15">0</span><i>+</i></b><span>năm kinh nghiệm</span></div>
+      <div class="hm"><b><span class="cnt-up" data-t="1200">0</span><i>+</i></b><span>công trình</span></div>
+      <div class="hm"><b><span class="cnt-up" data-t="50">0</span><i>+</i></b><span>loại đá</span></div>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <div class="panel gr fleck">
+      <div class="stone-bg"></div>
+      <svg class="veins" viewBox="0 0 500 800" preserveAspectRatio="none">
+        <path d="M-20 140 C 120 190, 210 90, 340 150 S 520 120, 540 170" fill="none" stroke="rgba(255,255,255,.13)" stroke-width="2.5"/>
+        <path d="M-20 370 C 140 420, 250 320, 380 390 S 530 360, 550 400" fill="none" stroke="rgba(255,255,255,.09)" stroke-width="3.5"/>
+        <path d="M-20 590 C 110 640, 260 540, 390 610 S 530 580, 550 620" fill="none" stroke="rgba(124,194,129,.3)" stroke-width="2.5"/>
+      </svg>
+    </div>
+    <div class="rot-badge">
+      <svg viewBox="0 0 100 100">
+        <defs><path id="cir" d="M50,50 m-38,0 a38,38 0 1,1 76,0 a38,38 0 1,1 -76,0"/></defs>
+        <text><textPath href="#cir">đá thật · giá trị thật · chương tiến granite ·&#160;</textPath></text>
+      </svg>
+      <span class="core">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+      </span>
+    </div>
+    <div class="hero-card">
+      <span class="chip gr fleck"></span>
+      <span><b>Xanh Ngọc Brazil</b><small>Mẫu đá được yêu thích 2026</small></span>
+    </div>
+  </div>
+
+  <div class="hero-ticker">
+    <div class="ticker-track" id="ticker">
+      <span>Mặt bếp <b>●</b></span><span>Cầu thang <b>●</b></span><span>Mặt tiền <b>●</b></span>
+      <span>Lát sảnh <b>●</b></span><span>Lavabo <b>●</b></span><span>Đá dự án <b>●</b></span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= GIỚI THIỆU ================= -->
+<section class="sec" id="gioi-thieu">
+  <div class="shell">
+    <div class="sec-tag rv"><span class="no">(01)</span><h2>Giới thiệu</h2><span class="fill"></span><span class="cnt">Từ 2011 — nay</span></div>
+    <div class="intro-grid">
+      <h3 class="big-title rv">Mỗi phiến đá là <span class="it">một tác phẩm</span> hàng triệu năm tuổi.</h3>
+      <div class="intro-copy rv">
+        <p>Granite hình thành từ magma nguội chậm dưới lòng đất qua hàng triệu năm — cứng, bền và mang vân đá không phiến nào giống phiến nào. <strong>Chương Tiến Granite</strong> tuyển chọn trực tiếp từ mỏ, chế tác bằng máy CNC hiện đại và lắp đặt bởi đội thợ hơn 15 năm tay nghề.</p>
+        <p>Chúng tôi tin rằng đá tự nhiên không chỉ là vật liệu — đó là khí chất của công trình. Vì vậy, mỗi dự án đều được chăm chút như thể đó là công trình của chính mình.</p>
+        <div class="intro-stats">
+          <div class="ist"><b><span class="cnt-up" data-t="5000">0</span><i>m²</i></b><span>năng lực sản xuất mỗi tháng</span></div>
+          <div class="ist"><b><span class="cnt-up" data-t="98">0</span><i>%</i></b><span>khách hàng hài lòng</span></div>
+          <div class="ist"><b><span class="cnt-up" data-t="10">0</span><i>năm</i></b><span>bảo hành công trình</span></div>
+          <div class="ist"><b><span class="cnt-up" data-t="63">0</span><i>tỉnh</i></b><span>đã có công trình thi công</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= DỊCH VỤ ================= -->
+<section class="sec svc" id="dich-vu">
+  <div class="shell">
+    <div class="sec-tag rv"><span class="no">(02)</span><h2>Dịch vụ</h2><span class="fill"></span><span class="cnt">06 hạng mục</span></div>
+    <div class="svc-head rv">
+      <h3 class="big-title">Trọn gói từ <span class="it" style="color:var(--ctg-green)">phiến đá thô</span><br>đến công trình hoàn thiện</h3>
+      <p>Nhấn vào từng hạng mục để xem chi tiết. Một đầu mối duy nhất — khảo sát, chế tác, lắp đặt, bảo hành.</p>
+    </div>
+    <div class="acc rv">
+      <div class="acc-item open">
+        <button class="acc-btn"><span class="acc-no">/01</span><h3>Ốp lát mặt tiền &amp; sảnh lớn</h3><span class="acc-x"></span></button>
+        <div class="acc-body">
+          <div class="acc-inner">
+            <span></span>
+            <p>Thi công đá granite khổ lớn cho mặt tiền, sảnh chính, hành lang. Hệ khung xương inox chống trượt, keo chuyên dụng ngoài trời, chịu được mọi điều kiện thời tiết.</p>
+            <div class="acc-tags"><span>Khổ lớn</span><span>Ngoài trời</span><span>Khung inox</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-btn"><span class="acc-no">/02</span><h3>Mặt bếp · quầy bar · lavabo</h3><span class="acc-x"></span></button>
+        <div class="acc-body">
+          <div class="acc-inner">
+            <span></span>
+            <p>Đo đạc tại nhà, cắt CNC theo kích thước riêng, khoét chậu — bếp âm chính xác tuyệt đối, mài cạnh vát kim cương, chống thấm nano bề mặt.</p>
+            <div class="acc-tags"><span>Cắt CNC</span><span>Chống thấm</span><span>Theo yêu cầu</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-btn"><span class="acc-no">/03</span><h3>Cầu thang &amp; lan can đá</h3><span class="acc-x"></span></button>
+        <div class="acc-body">
+          <div class="acc-inner">
+            <span></span>
+            <p>Bậc thang nguyên khối dày 2–3cm, mũi bậc chống trượt, chiếu nghỉ liền mạch không ghép nối. Lan can — trụ cầu thang chạm khắc theo bản vẽ.</p>
+            <div class="acc-tags"><span>Nguyên khối</span><span>Chống trượt</span><span>Chạm khắc</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-btn"><span class="acc-no">/04</span><h3>Đá dự án — khối lượng lớn</h3><span class="acc-x"></span></button>
+        <div class="acc-body">
+          <div class="acc-inner">
+            <span></span>
+            <p>Năng lực cung ứng 5.000 m²/tháng cho khách sạn, resort, tòa nhà văn phòng. Hồ sơ CO/CQ đầy đủ, tiến độ cam kết bằng hợp đồng.</p>
+            <div class="acc-tags"><span>5.000 m²/tháng</span><span>CO/CQ</span><span>Đúng tiến độ</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-btn"><span class="acc-no">/05</span><h3>Gia công theo bản vẽ thiết kế</h3><span class="acc-x"></span></button>
+        <div class="acc-body">
+          <div class="acc-inner">
+            <span></span>
+            <p>Cắt xẻ, uốn cong, khò nhám, phun cát, chạm khắc hoa văn — hiện thực hóa mọi ý tưởng của kiến trúc sư trên chất liệu đá tự nhiên.</p>
+            <div class="acc-tags"><span>Theo bản vẽ</span><span>Khò nhám</span><span>Điêu khắc</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-btn"><span class="acc-no">/06</span><h3>Bảo trì &amp; phục hồi độ bóng</h3><span class="acc-x"></span></button>
+        <div class="acc-body">
+          <div class="acc-inner">
+            <span></span>
+            <p>Đánh bóng lại bề mặt xuống cấp, xử lý ố vàng — trầy xước, phủ bóng nano định kỳ. Đá của bạn luôn như ngày đầu bàn giao.</p>
+            <div class="acc-tags"><span>Đánh bóng</span><span>Xử lý ố</span><span>Nano</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= BỘ SƯU TẬP ================= -->
+<section class="sec" id="bo-suu-tap">
+  <div class="shell">
+    <div class="sec-tag rv"><span class="no">(03)</span><h2>Bộ sưu tập</h2><span class="fill"></span><span class="cnt">50+ mẫu đá</span></div>
+    <div class="coll-head rv">
+      <h3 class="big-title">Kho đá <span class="it">tuyển chọn</span></h3>
+      <span class="drag-hint">Kéo để khám phá
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </span>
+    </div>
+    <div class="rail-wrap rv">
+      <div class="rail" id="rail">
+        <div class="rock"><div class="rock-sw gr"><div class="fill f-black fleck"></div><span class="rock-tag hl">Bán chạy №1</span></div>
+          <div class="rock-info"><div><h3>Đen Kim Sa</h3><small>Ấn Độ · bóng gương</small></div><div class="rock-price">1.250K<i>/m²</i></div></div></div>
+        <div class="rock"><div class="rock-sw gr"><div class="fill f-white fleck"></div><span class="rock-tag">Thanh lịch</span></div>
+          <div class="rock-info"><div><h3>Trắng Sa Mạc</h3><small>Bình Định · vân mây</small></div><div class="rock-price">850K<i>/m²</i></div></div></div>
+        <div class="rock"><div class="rock-sw gr"><div class="fill f-green fleck"></div><span class="rock-tag hl">Signature</span></div>
+          <div class="rock-info"><div><h3>Xanh Ngọc</h3><small>Brazil · độc bản</small></div><div class="rock-price">2.100K<i>/m²</i></div></div></div>
+        <div class="rock"><div class="rock-sw gr"><div class="fill f-gold fleck"></div><span class="rock-tag">Sang trọng</span></div>
+          <div class="rock-info"><div><h3>Vàng Hoàng Gia</h3><small>Ấn Độ · vân sóng</small></div><div class="rock-price">1.450K<i>/m²</i></div></div></div>
+        <div class="rock"><div class="rock-sw gr"><div class="fill f-red fleck"></div><span class="rock-tag">Ấm áp</span></div>
+          <div class="rock-info"><div><h3>Đỏ Ruby</h3><small>Bình Định · hạt mịn</small></div><div class="rock-price">980K<i>/m²</i></div></div></div>
+        <div class="rock"><div class="rock-sw gr"><div class="fill f-grey fleck"></div><span class="rock-tag">Tối giản</span></div>
+          <div class="rock-info"><div><h3>Xám Khói</h3><small>Thanh Hóa · khò nhám</small></div><div class="rock-price">650K<i>/m²</i></div></div></div>
+      </div>
+      <div class="rail-bar"><i id="railBar"></i></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SO SÁNH THÔ / BÓNG ================= -->
+<section class="sec compare-sec">
+  <div class="shell">
+    <div class="sec-tag rv"><span class="no">(04)</span><h2>Chế tác</h2><span class="fill"></span><span class="cnt">Thô → Bóng gương</span></div>
+    <div class="compare-grid">
+      <div class="compare-copy rv">
+        <h3 class="big-title">Từ đá thô đến <span class="it">bóng gương</span> — kéo để thấy khác biệt</h3>
+        <p>Cùng một phiến đá — trước và sau khi qua 7 bước mài với đầu mài kim cương từ thô đến siêu mịn, rồi phủ bóng nano bề mặt.</p>
+        <ul class="cmp-list">
+          <li><span class="dotc">✓</span>7 cấp đầu mài kim cương, độ bóng đạt 90–95 GU</li>
+          <li><span class="dotc">✓</span>Phủ nano chống thấm, chống ố bề mặt</li>
+          <li><span class="dotc">✓</span>Mài cạnh vát, bo tròn, gãy cạnh theo yêu cầu</li>
+        </ul>
+      </div>
+      <div class="cmp gr rv" id="cmp" style="--cut:50%">
+        <div class="layer raw fleck"></div>
+        <div class="layer pol fleck"></div>
+        <span class="cmp-lab l">Đá thô</span>
+        <span class="cmp-lab r">Đã đánh bóng</span>
+        <div class="cmp-handle">
+          <span class="knob">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7 3 12l5 5M16 7l5 5-5 5"/></svg>
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= DỰ ÁN ================= -->
+<section class="sec stack-sec" id="du-an">
+  <div class="shell">
+    <div class="sec-tag rv"><span class="no">(05)</span><h2>Dự án tiêu biểu</h2><span class="fill"></span><span class="cnt">1.200+ công trình</span></div>
+    <div class="stack">
+      <article class="st-card st-1">
+        <div class="st-info">
+          <span class="cat">Biệt thự tư nhân</span>
+          <div>
+            <h3>Biệt thự Vinhomes Riverside</h3>
+            <p style="margin-top:14px">Toàn bộ mặt tiền, sảnh và cầu thang bằng đá Đen Kim Sa kết hợp Trắng Sa Mạc — tương phản mạnh, sang trọng vượt thời gian.</p>
+          </div>
+          <div class="st-foot">
+            <div class="st-num">
+              <div><b>850 m²</b><span>diện tích đá</span></div>
+              <div><b>45 ngày</b><span>thi công</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="st-vis gr"><div class="bg fleck"></div>
+          <span class="go"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+        </div>
+      </article>
+      <article class="st-card st-2">
+        <div class="st-info">
+          <span class="cat">Khách sạn 5★</span>
+          <div>
+            <h3>Đà Nẵng Bay Hotel</h3>
+            <p style="margin-top:14px">3.200 m² đá granite cho sảnh đón, hành lang và 28 tầng thang máy — bàn giao trước tiến độ 2 tuần, đạt chuẩn nghiệm thu quốc tế.</p>
+          </div>
+          <div class="st-foot">
+            <div class="st-num">
+              <div><b>3.200 m²</b><span>diện tích đá</span></div>
+              <div><b>28 tầng</b><span>hạng mục</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="st-vis gr"><div class="bg fleck"></div>
+          <span class="go"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+        </div>
+      </article>
+      <article class="st-card st-3">
+        <div class="st-info">
+          <span class="cat">Nghỉ dưỡng</span>
+          <div>
+            <h3>Resort Hồ Tràm Riviera</h3>
+            <p style="margin-top:14px">5.800 m² đá khò nhám chống trượt cho hồ bơi vô cực, lối dạo vườn và 40 villa hướng biển — bền vững trước khí hậu biển khắc nghiệt.</p>
+          </div>
+          <div class="st-foot">
+            <div class="st-num">
+              <div><b>5.800 m²</b><span>diện tích đá</span></div>
+              <div><b>40 villa</b><span>hạng mục</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="st-vis gr"><div class="bg fleck"></div>
+          <span class="go"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= QUOTE ================= -->
+<section class="qband">
+  <div class="ghost">granite</div>
+  <div class="shell">
+    <blockquote id="quoteWords">Chúng tôi không bán đá. Chúng tôi trao lại vẻ đẹp mà thiên nhiên đã mất hàng triệu năm để tạo ra — được chế tác chính xác cho công trình của bạn.</blockquote>
+    <cite>Nguyễn Chương Tiến — Nhà sáng lập</cite>
+  </div>
+</section>
+
+<!-- ================= QUY TRÌNH ================= -->
+<section class="sec">
+  <div class="shell">
+    <div class="sec-tag rv"><span class="no">(06)</span><h2>Quy trình</h2><span class="fill"></span><span class="cnt">04 bước</span></div>
+    <div class="steps rv">
+      <div class="step">
+        <span class="n">01</span>
+        <h3>Khảo sát miễn phí</h3>
+        <p>Đo đạc laser tại công trình, tư vấn loại đá theo phong cách &amp; ngân sách.</p>
+        <span class="ar"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+      </div>
+      <div class="step">
+        <span class="n">02</span>
+        <h3>Chốt mẫu &amp; báo giá</h3>
+        <p>Xem đá thật tại xưởng, báo giá chi tiết từng m² — không phát sinh.</p>
+        <span class="ar"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+      </div>
+      <div class="step">
+        <span class="n">03</span>
+        <h3>Chế tác CNC</h3>
+        <p>Cắt — mài — đánh bóng theo bản vẽ, nghiệm thu tại xưởng trước khi giao.</p>
+        <span class="ar"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+      </div>
+      <div class="step">
+        <span class="n">04</span>
+        <h3>Lắp đặt &amp; bảo hành</h3>
+        <p>Thi công gọn sạch, bàn giao đúng hẹn, bảo hành 10 năm bằng văn bản.</p>
+        <span class="ar"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= LIÊN HỆ ================= -->
+<section class="sec cta2" id="lien-he">
+  <div class="halo"></div>
+  <div class="shell">
+    <div class="cta2-grid">
+      <div class="rv">
+        <div class="sec-tag" style="border-color:var(--ctg-line-dark)"><span class="no" style="color:var(--ctg-green)">(07)</span><h2>Liên hệ</h2></div>
+        <h3 class="big-title">Bắt đầu công trình <span class="it">của bạn</span> ngay hôm nay</h3>
+        <p class="lead">Gửi bản vẽ hoặc vài dòng mô tả — chúng tôi khảo sát miễn phí và gửi báo giá chi tiết trong vòng 24 giờ.</p>
+        <ul class="c-lines">
+          <li><a href="tel:0987654321"><b>0987 654 321</b><span>Hotline 24/7</span></a></li>
+          <li><a href="mailto:lienhe@chuongtiengranite.vn"><b>lienhe@chuongtiengranite.vn</b><span>Email</span></a></li>
+          <li><a href="#"><b>Km 12, QL1A, Thanh Trì, Hà Nội</b><span>Xưởng &amp; showroom</span></a></li>
+          <li><a href="#"><b>7:30 – 18:00 (T2–T7)</b><span>Giờ mở cửa</span></a></li>
+        </ul>
+      </div>
+      <div class="form2 rv">
+        <h3>Yêu cầu báo giá</h3>
+        <p>Phản hồi trong 30 phút giờ hành chính.</p>
+        <!-- Khi lên WordPress, nên thay form này bằng shortcode Contact Form 7 / WPForms
+             để nhận được email thật. Form dưới đây chỉ là demo giao diện. -->
+        <form id="qform">
+          <div class="fg fg-row">
+            <input type="text" placeholder="Họ và tên *" required>
+            <input type="tel" placeholder="Số điện thoại *" required>
+          </div>
+          <div class="fg">
+            <select required>
+              <option value="" selected disabled>Bạn quan tâm hạng mục nào?</option>
+              <option>Mặt tiền / sảnh</option>
+              <option>Mặt bếp / lavabo</option>
+              <option>Cầu thang / lan can</option>
+              <option>Dự án khối lượng lớn</option>
+              <option>Khác</option>
+            </select>
+          </div>
+          <div class="fg"><textarea rows="4" placeholder="Mô tả ngắn về công trình (vị trí, diện tích, mong muốn…)"></textarea></div>
+          <button type="submit" class="pill magnetic"><span>Gửi yêu cầu</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4z"/><path d="M22 2 11 13"/></svg>
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER riêng của demo.
+     Nếu dùng footer Flatsome thì xoá khối này. ================= -->
+<footer class="foot2">
+  <div class="foot2-in">
+    <a href="#top" class="brand">
+      <span class="brand-mark">CT</span>
+      <span>Chương Tiến<small>Granite Studio</small></span>
+    </a>
+    <nav>
+      <a href="#gioi-thieu">Giới thiệu</a>
+      <a href="#dich-vu">Dịch vụ</a>
+      <a href="#bo-suu-tap">Bộ sưu tập</a>
+      <a href="#du-an">Dự án</a>
+      <a href="#lien-he">Liên hệ</a>
+    </nav>
+  </div>
+  <div class="foot2-base">
+    <span>© 2026 Chương Tiến Granite — Đá thật, giá trị thật.</span>
+    <span>Thiết kế bởi Chương Tiến Granite</span>
+  </div>
+</footer>
+
+<button id="top2" aria-label="Lên đầu trang">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+</button>
+
+</div><!-- /#ctg -->
