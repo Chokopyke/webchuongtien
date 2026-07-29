@@ -1,6 +1,11 @@
 # Chương Tiến Granite — Website Demo
 
-Bản demo trang chủ cho website **Chương Tiến Granite** — chuyên cung cấp & lắp đặt công trình đá granite tự nhiên.
+Các bản demo trang chủ cho website **Chương Tiến Granite** — chuyên cung cấp & lắp đặt công trình đá granite tự nhiên.
+
+| File | Phong cách |
+|---|---|
+| `index.html` | Demo 1 — Luxury tối, serif cổ điển (Playfair Display), hero phiến đá 3D lơ lửng |
+| `demo2.html` | Demo 2 — Editorial sáng, typography lớn (Fraunces + Space Grotesk), accordion dịch vụ, carousel kéo tay, slider so sánh đá thô/bóng, thẻ dự án xếp chồng khi cuộn |
 
 ## Đặc điểm
 
