@@ -40,4 +40,5 @@ Thư mục [`wordpress/`](wordpress/) chứa Demo 2 được tách thành 3 file
 - `wordpress/chuong-tien.html` — khung HTML, bọc trong `<div id="ctg">`
 - `wordpress/chuong-tien.css` — toàn bộ style, mọi selector scope theo `#ctg` để không đè CSS của Flatsome
 - `wordpress/chuong-tien.js` — toàn bộ animation, tự kiểm tra `#ctg` tồn tại trước khi chạy
-- `wordpress/HUONG-DAN.md` — hướng dẫn tích hợp từng bước (nạp font, dán CSS/JS, tạo trang, nối form liên hệ với Contact Form 7/WPForms)
+- `wordpress/ctg-mu-loader.php` — mu-plugin nạp font/CSS/JS tự động, upload qua File Manager (né lỗi 406 do WAF chặn khi dán CSS dài vào ô nhập liệu wp-admin)
+- `wordpress/HUONG-DAN.md` — hướng dẫn tích hợp từng bước (nạp font, dán CSS/JS, tạo trang, nối form liên hệ với Contact Form 7/WPForms, xử lý lỗi 406)
