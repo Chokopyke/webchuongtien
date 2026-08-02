@@ -101,3 +101,11 @@ A: Toàn bộ mảng màu đá (mặt bếp, thẻ sản phẩm, dự án...) l�
 
 **Q: Có xung đột jQuery/Flatsome không?**
 A: Không — JS demo viết bằng JavaScript thuần (vanilla), không dùng jQuery, không định nghĩa biến global nào ngoài việc lắng nghe sự kiện trong phạm vi `#ctg`.
+
+**Q: Dán CSS vào WPCode (hoặc plugin custom CSS/JS khác) bị lỗi trang trắng / "HTTP ERROR 406" khi bấm Save?**
+A: Đây là do **tường lửa/WAF của hosting** (ModSecurity, Imunify360... — rất phổ biến ở hosting dùng chung) chặn request lưu snippet, **không phải lỗi cú pháp CSS**. Bản CSS hiện tại (từ bản cập nhật gần nhất) đã encode toàn bộ texture đá granite sang base64 thay vì `%3Csvg...`, nên không còn chuỗi nào giống `<svg`/`<filter` để WAF hiểu nhầm là tấn công XSS — nếu bạn tải lại file `chuong-tien.css` mới nhất và dán lại, lỗi 406 này sẽ hết trong đa số trường hợp.
+
+Nếu vẫn còn bị 406:
+1. **Cách chắc chắn nhất — không qua ô textarea nữa:** Upload `chuong-tien.css` và `chuong-tien.js` thành file thật vào thư mục child theme (qua File Manager của hosting hoặc FTP), rồi enqueue bằng `functions.php` theo **Cách B** ở Bước 1 phía trên. Cách này trình duyệt tải file trực tiếp (GET tĩnh), không đi qua request lưu snippet nên WAF không soi nội dung.
+2. Hoặc thử dán CSS thành nhiều đoạn nhỏ hơn (chia làm 2–3 snippet) để xác định đúng dòng nào bị chặn.
+3. Hoặc liên hệ hỗ trợ hosting, nhờ họ kiểm tra **WAF/ModSecurity log** quanh thời điểm bạn bấm Save — họ có thể cho biết rule nào chặn và tạm thời loại trừ (whitelist) cho tài khoản admin của bạn.
