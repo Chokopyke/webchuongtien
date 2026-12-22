@@ -1,0 +1,109 @@
+<!-- ============================================================
+  CHƯƠNG TIẾN GRANITE — Khối 2 bản đồ (Showroom + Kho đá)
+  Dán toàn bộ nội dung file này vào phần tử "HTML" trong UX Builder,
+  ngay vị trí bạn đang có 1 map, để thay bằng 2 map cạnh nhau.
+  Tự chứa HTML + CSS, class đặt tên riêng (ctgm-...) nên không đụng
+  CSS khác của Flatsome hay của khối demo lớn trước đó.
+============================================================= -->
+<div class="ctgm-wrap">
+  <div class="ctgm-grid">
+
+    <div class="ctgm-card" style="animation-delay:.05s">
+      <div class="ctgm-frame">
+        <span class="ctgm-badge">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.1 7-11a7 7 0 1 0-14 0c0 5.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          Showroom
+        </span>
+        <iframe
+          src="https://www.google.com/maps?q=6%20Nguy%E1%BB%85n%20V%C4%83n%20Linh%2C%20L%E1%BA%A1ch%20Tray%2C%20L%C3%AA%20Ch%C3%A2n%2C%20H%E1%BA%A3i%20Ph%C3%B2ng&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Bản đồ Showroom Chương Tiến Granite"></iframe>
+      </div>
+      <div class="ctgm-body">
+        <h3>Showroom / Cửa hàng</h3>
+        <p>6 Nguyễn Văn Linh, Lạch Tray, Lê Chân, Hải Phòng</p>
+        <p class="ctgm-note">Hotline: 0788 263 646</p>
+        <a class="ctgm-btn" target="_blank" rel="noopener"
+           href="https://www.google.com/maps/search/?api=1&query=6%20Nguy%E1%BB%85n%20V%C4%83n%20Linh%2C%20L%E1%BA%A1ch%20Tray%2C%20L%C3%AA%20Ch%C3%A2n%2C%20H%E1%BA%A3i%20Ph%C3%B2ng">
+          Chỉ đường
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="ctgm-card ctgm-alt" style="animation-delay:.2s">
+      <div class="ctgm-frame">
+        <span class="ctgm-badge ctgm-badge-alt">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="9" width="18" height="12" rx="1.5"/><path d="M3 9 12 3l9 6"/></svg>
+          Kho đá
+        </span>
+        <iframe
+          src="https://www.google.com/maps?q=190%20%C4%90%C6%B0%E1%BB%9Dng%20%C4%90%E1%BA%A1i%20M%E1%BB%97%2C%20H%C3%A0%20%C4%90%C3%B4ng%2C%20H%C3%A0%20N%E1%BB%99i&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Bản đồ Kho đá Chương Tiến Granite"></iframe>
+      </div>
+      <div class="ctgm-body">
+        <h3>Kho đá nguyên liệu</h3>
+        <p>190 Đường Đại Mỗ, Hà Đông, Hà Nội</p>
+        <p class="ctgm-note">Đối diện cây xăng số 68</p>
+        <a class="ctgm-btn" target="_blank" rel="noopener"
+           href="https://www.google.com/maps/search/?api=1&query=190%20%C4%90%C6%B0%E1%BB%9Dng%20%C4%90%E1%BA%A1i%20M%E1%BB%97%2C%20H%C3%A0%20%C4%90%C3%B4ng%2C%20H%C3%A0%20N%E1%BB%99i">
+          Chỉ đường
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<style>
+.ctgm-wrap{max-width:1200px;margin:0 auto;padding:10px}
+.ctgm-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.ctgm-card{
+  background:#ffffff;border-radius:20px;overflow:hidden;
+  box-shadow:0 10px 30px -14px rgba(20,22,19,.25);
+  transition:transform .4s cubic-bezier(.19,1,.22,1),box-shadow .4s;
+  opacity:0;transform:translateY(26px);
+  animation:ctgmIn .8s cubic-bezier(.19,1,.22,1) forwards;
+}
+@keyframes ctgmIn{to{opacity:1;transform:translateY(0)}}
+.ctgm-card:hover{transform:translateY(-8px);box-shadow:0 30px 60px -20px rgba(20,22,19,.35)}
+.ctgm-frame{position:relative;aspect-ratio:4/3;background:#eaf5eb}
+.ctgm-frame iframe{
+  width:100%;height:100%;border:0;display:block;
+  filter:grayscale(45%) contrast(1.05) saturate(1.1);
+  transition:filter .7s ease;
+}
+.ctgm-card:hover .ctgm-frame iframe{filter:grayscale(0) contrast(1) saturate(1)}
+.ctgm-badge{
+  position:absolute;left:14px;top:14px;z-index:2;
+  display:inline-flex;align-items:center;gap:7px;
+  background:#255c33;color:#ffffff;padding:8px 16px;border-radius:99px;
+  font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
+  box-shadow:0 8px 18px -8px rgba(37,92,51,.6);
+}
+.ctgm-badge-alt{background:#141613}
+.ctgm-body{padding:22px 24px 26px}
+.ctgm-body h3{
+  font-size:1.15rem;font-weight:700;margin:0 0 8px;color:#141613;
+  font-family:Georgia,'Times New Roman',serif;
+}
+.ctgm-body p{margin:0 0 4px;color:#4a4f49;font-size:.95rem;line-height:1.5}
+.ctgm-note{color:#3c7a48 !important;font-weight:600;font-size:.85rem !important}
+.ctgm-btn{
+  display:inline-flex;align-items:center;gap:8px;margin-top:16px;
+  background:#255c33;color:#ffffff;padding:12px 22px;border-radius:99px;
+  font-size:.9rem;font-weight:700;text-decoration:none;
+  transition:background .3s,transform .35s cubic-bezier(.34,1.56,.64,1),box-shadow .35s;
+}
+.ctgm-btn svg{transition:transform .35s cubic-bezier(.34,1.56,.64,1)}
+.ctgm-btn:hover{background:#7cc281;color:#141613;transform:translateY(-3px);box-shadow:0 14px 26px -10px rgba(124,194,129,.6)}
+.ctgm-btn:hover svg{transform:translateX(4px)}
+@media (max-width:760px){
+  .ctgm-grid{grid-template-columns:1fr;gap:20px}
+  .ctgm-frame{aspect-ratio:16/10}
+}
+</style>
