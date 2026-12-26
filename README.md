@@ -7,7 +7,8 @@ Các bản demo trang chủ cho website **Chương Tiến Granite** — chuyên 
 | `index.html` | Demo 1 — Luxury tối, serif cổ điển (Playfair Display), hero phiến đá 3D lơ lửng |
 | `demo2.html` | Demo 2 — Editorial sáng, typography lớn (Fraunces + Space Grotesk), accordion dịch vụ, carousel kéo tay, slider so sánh đá thô/bóng, thẻ dự án xếp chồng khi cuộn |
 | `demo3.html` | Demo 3 — Clean & wow: nền trắng/sáng chủ đạo, bố cục bento grid hiện đại (kiểu SaaS cao cấp), hero với card nổi bồng bềnh, nav dạng pill nổi, viền gradient xoay ở CTA |
-| `demo4.html` | Demo 4 – Thiết kế lại từ nội dung, ảnh và logo thật của chuongtiengranite.com: phiến đá thật phủ màn đầu, thư viện 30 mẫu đá, phòng thử đá 3D (bếp, cầu thang, thang máy). Mã nguồn tách riêng ở `docs/` (thư mục GitHub Pages xuất bản), đóng gói lại bằng `python3 docs/dong-goi.py` |
+| `demo4.html` | Demo 4 – Màn đầu phủ phiến đá thật, phòng thử đá 3D (bản đóng gói một file, đã ngừng phát triển) |
+| `docs/` | **Website hiện tại** – 8 trang cho khách chọn đá: 86 mẫu đá, 62 công trình thật, tính diện tích, bảng chọn và soạn tin báo giá. GitHub Pages xuất bản từ thư mục này. Dữ liệu ở `docs/du-lieu.js`, ảnh ở `docs/anh/` |
 
 ## Đặc điểm
 

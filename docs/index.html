@@ -3,147 +3,41 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<!-- Bản xem thử: chặn Google lập chỉ mục để không trùng nội dung với chuongtiengranite.com. Xoá dòng dưới khi đưa lên website chính. -->
+<title>Chương Tiến Granite</title>
+<meta name="claude:search" content="Website cửa hàng đá ốp lát Chương Tiến Granite: xem mẫu đá granite, marble theo tông màu, xem ảnh công trình thật, tính diện tích đá cần dùng, lưu và so sánh mẫu rồi gửi yêu cầu báo giá qua Zalo.">
+<meta name="description" content="Xem đá granite, marble trong nhà thật trước khi chọn. Cung cấp và thi công tại Hải Phòng, Hà Nội.">
+<!-- Bản xem thử: không cho Google lập chỉ mục để khỏi trùng chuongtiengranite.com. Xoá dòng dưới khi dùng làm website chính. -->
 <meta name="robots" content="noindex">
-<title>Chương Tiến Granite – Đá ốp lát granite, marble tại Hải Phòng và Hà Nội</title>
-<meta name="description" content="Cung cấp và thi công đá granite, marble cho bàn bếp, cầu thang, mặt tiền, thang máy – trọn gói từ tư vấn tới hoàn thiện. Showroom 6 Nguyễn Văn Linh, Hải Phòng.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="giao-dien.css">
 </head>
 <body>
 <div id="ct">
-
-<header class="top dark-ink" id="top-bar">
-  <a class="logo" href="#dau-trang" aria-label="Chương Tiến Granite, về đầu trang"><img class="l-w" src="img/logo-trang.webp" alt="" width="560" height="271"><img class="l-d" src="img/logo-dam.webp" alt="" width="560" height="271"></a>
+<a class="skip" href="#noi-dung">Bỏ qua menu</a>
+<header class="bar">
+  <a class="logo" href="#trang-chu"><img src="anh/logo-xanh.webp" alt="Chương Tiến Granite, trang chủ" width="480" height="232"></a>
   <nav id="menu" aria-label="Menu chính">
-    <a href="#mau-da">Mẫu đá</a><a href="#thu-da">Thử đá 3D</a><a href="#hang-muc">Hạng mục</a><a href="#du-an">Dự án</a><a href="#ve-chung-toi">Về chúng tôi</a><a href="#lien-he">Liên hệ</a>
+    <a href="#mau-da">Mẫu đá</a><a href="#nha-that">Đá trong nhà thật</a><a href="#cam-nang">Tính đá</a><a href="#ve-chung-toi">Về chúng tôi</a><a href="#lien-he">Liên hệ</a>
   </nav>
-  <a class="call" href="tel:0772246079">0772.246.079</a>
-  <button class="burger" id="burger" aria-label="Mở menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+  <a class="pickbtn" href="#bang-chon">Bảng chọn<b id="dem" hidden></b></a>
+  <button class="burger" id="burger" type="button" aria-label="Mở menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
 </header>
-
-<main>
-<section class="hero" id="dau-trang" data-tone="light">
-  <div class="hero-bg" id="hero-bg"><img src="img/hero-marble-xanh-ngoc-van-chan.webp" alt=""></div>
-  <canvas id="hero-gl" aria-hidden="true"></canvas>
-  <div class="hero-in">
-    <div class="hero-text">
-      <h1><span><b>Giải pháp đá</b></span> <span><b>ốp lát cho mọi</b></span> <span><b>không gian</b></span></h1>
-      <p>Cung cấp và thi công đá granite, marble cho bàn bếp, cầu thang, mặt tiền, thang máy – trọn gói từ tư vấn tới hoàn thiện.</p>
-      <div class="acts"><a class="btn" href="#mau-da">Khám phá mẫu đá</a><a class="lnk" href="#du-an">Dự án đã thi công</a></div>
-    </div>
-    <div class="pick">
-      <p id="hero-name">Đá Marble Xanh Ngọc Văn Chấn</p>
-      <div id="hero-pick" role="group" aria-label="Chọn phiến đá"></div>
-    </div>
-  </div>
-</section>
-
-<section class="wrap facts">
-  <h2>Hơn 20 năm đồng hành cùng những công trình đá</h2>
-  <dl>
-    <div><dt>Năm kinh nghiệm</dt><dd><span data-n="20">20</span>+</dd></div>
-    <div><dt>Công trình</dt><dd><span data-n="500">500</span>+</dd></div>
-    <div><dt>Mẫu đá</dt><dd><span data-n="100">100</span>+</dd></div>
-  </dl>
-</section>
-
-<section class="lib" id="mau-da">
-  <div class="wrap head">
-    <h2>Mẫu đá</h2>
-    <p>Vân chụp từ phiến đá thật. Chạm vào một mẫu để xem lớn, hoặc thử ngay trong không gian 3D.</p>
-  </div>
-  <div class="wrap filters">
-    <div class="seg" id="f-kind" role="group" aria-label="Loại đá"></div>
-    <div class="cols" id="f-color" role="group" aria-label="Màu đá"></div>
-  </div>
-  <div class="grid" id="grid"></div>
-  <div class="wrap more"><button class="btn line" id="more" type="button"></button><a class="lnk" href="https://chuongtiengranite.com/san-pham/">Tất cả sản phẩm trên website</a></div>
-</section>
-
-<section class="studio" id="thu-da" aria-label="Thử đá trong không gian 3D">
-  <div class="s-top">
-    <h2>Thử đá trong không gian của bạn</h2>
-    <div class="seg" id="s-scene" role="group" aria-label="Không gian"></div>
-  </div>
-  <div class="view" id="view"><p class="hint" id="hint">Kéo để xoay góc nhìn</p></div>
-  <div class="s-bot">
-    <div class="s-now"><strong id="s-name"></strong><a class="lnk" id="s-ask" href="https://zalo.me/0772246079" target="_blank" rel="noopener">Hỏi giá mẫu này qua Zalo</a></div>
-    <div class="strip" id="strip" role="group" aria-label="Chọn đá"></div>
-  </div>
-</section>
-
-<section class="works" id="hang-muc">
-  <div class="wrap head"><h2>Hạng mục thi công</h2><p>Thi công trọn gói, từ tư vấn, thiết kế đến hoàn thiện sản phẩm.</p></div>
-  <div class="panels" id="panels"></div>
-</section>
-
-<section class="proj" id="du-an">
-  <div class="pin">
-    <div class="wrap head"><h2>Dự án đã thi công</h2><p>Mỗi công trình là minh chứng cho chất lượng đá tự nhiên và năng lực thi công của Chương Tiến Granite.</p></div>
-    <div class="track" id="track" tabindex="0" role="region" aria-label="Các dự án đã thi công"></div>
-  </div>
-</section>
-
-<section class="about" id="ve-chung-toi">
-  <figure class="kho"><img src="img/kho.webp" alt="Kho đá với các phiến đá xếp trên giá và cẩu trục" loading="lazy" width="1200" height="1200"></figure>
-  <div class="wrap man">
-    <figure><img src="img/ong-chuong.webp" alt="Ông Nguyễn Văn Chương, chủ cửa hàng Chương Tiến Granite" loading="lazy" width="900" height="1200"></figure>
-    <div>
-      <blockquote>“Với sứ mệnh làm đẹp không gian sống và làm việc của khách hàng, tôi đã dành nhiều năm để nắm bắt sâu sắc về các xu hướng thiết kế và chất lượng sản phẩm.”</blockquote>
-      <p><strong>Ông Nguyễn Văn Chương</strong><br>Chủ cửa hàng Chương Tiến Granite</p>
-      <p>Chương Tiến Granite chuyên cung cấp đá tự nhiên và nhân tạo chất lượng cao. Đội ngũ thợ lành nghề, chuyên nghiệp, cam kết sự hoàn hảo từ thiết kế đến hoàn thiện sản phẩm.</p>
-      <a class="btn line" href="https://chuongtiengranite.com/ong-nguyen-van-chuong/">Câu chuyện của chúng tôi</a>
-    </div>
-  </div>
-</section>
-
-<section class="wrap rev">
-  <h2>Khách hàng nói gì</h2>
+<main id="noi-dung" tabindex="-1"></main>
+<footer class="foot">
   <div>
-    <article><p>Chất lượng đá rất đẹp, đường vân tự nhiên và bề mặt hoàn thiện sắc nét. Đội ngũ thi công làm việc cẩn thận, đúng tiến độ và xử lý từng chi tiết rất chỉn chu. Gia đình tôi rất hài lòng với công trình.</p><footer><img src="img/kh1.webp" alt="" loading="lazy" width="160" height="160"><span><strong>Anh Hùng</strong>Hồ Sen, Hải Phòng</span></footer></article>
-    <article><p>Đá có màu sắc đồng đều, độ bóng đẹp và tạo cảm giác rất sang trọng cho không gian. Các hạng mục được đo đạc, lắp đặt chính xác. Dịch vụ bảo hành và hỗ trợ sau thi công cũng rất chu đáo.</p><footer><img src="img/kh2.webp" alt="" loading="lazy" width="160" height="160"><span><strong>Anh Minh</strong>Đông Khê, Hải Phòng</span></footer></article>
-    <article><p>Chương Tiến tư vấn rất tận tâm, giúp tôi lựa chọn được loại đá phù hợp với thiết kế và ngân sách. Quá trình thi công chuyên nghiệp, sạch sẽ, bàn giao đúng hẹn. Thành phẩm thực tế đẹp hơn mong đợi.</p><footer><img src="img/kh3.webp" alt="" loading="lazy" width="160" height="160"><span><strong>Anh Hùng</strong>Cầu Diễn, Hà Nội</span></footer></article>
-  </div>
-</section>
-
-<section class="wrap news">
-  <a href="https://chuongtiengranite.com/tone-mau-da-op-lat/">
-    <img src="img/bai-viet.webp" alt="" loading="lazy" width="1200" height="899">
-    <div><p>Kiến thức về đá</p><h2>Cách chọn tone màu đá ốp lát phù hợp với không gian cho gia chủ</h2><span class="lnk">Đọc bài viết</span></div>
-  </a>
-</section>
-</main>
-
-<footer class="end" id="lien-he">
-  <div class="wrap">
     <h2>Bạn có công trình cần thi công?</h2>
-    <p>Liên hệ để được tư vấn, khảo sát tận nơi tại Hải Phòng và Hà Nội.</p>
-    <a class="big" href="tel:0772246079">0772.246.079</a>
-    <div class="acts"><a class="btn" href="https://zalo.me/0772246079" target="_blank" rel="noopener">Nhắn Zalo</a><a class="lnk" href="https://chuongtiengranite.com/lien-he/">Gửi yêu cầu qua form liên hệ</a></div>
-    <div class="maps">
-      <article><iframe title="Bản đồ showroom" loading="lazy" referrerpolicy="no-referrer-when-downgrade" data-src="https://www.google.com/maps?q=6%20Nguy%E1%BB%85n%20V%C4%83n%20Linh%2C%20L%E1%BA%A1ch%20Tray%2C%20L%C3%AA%20Ch%C3%A2n%2C%20H%E1%BA%A3i%20Ph%C3%B2ng&output=embed"></iframe>
-        <h3>Showroom</h3><p>6 Nguyễn Văn Linh, Lạch Tray, Lê Chân, Hải Phòng</p><a class="lnk" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=6%20Nguy%E1%BB%85n%20V%C4%83n%20Linh%2C%20L%E1%BA%A1ch%20Tray%2C%20L%C3%AA%20Ch%C3%A2n%2C%20H%E1%BA%A3i%20Ph%C3%B2ng">Chỉ đường đến showroom</a></article>
-      <article><iframe title="Bản đồ kho đá" loading="lazy" referrerpolicy="no-referrer-when-downgrade" data-src="https://www.google.com/maps?q=190%20%C4%90%C6%B0%E1%BB%9Dng%20%C4%90%E1%BA%A1i%20M%E1%BB%97%2C%20H%C3%A0%20%C4%90%C3%B4ng%2C%20H%C3%A0%20N%E1%BB%99i&output=embed"></iframe>
-        <h3>Kho đá</h3><p>190 Đường Đại Mỗ, Hà Đông, Hà Nội (đối diện cây xăng số 68)</p><a class="lnk" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=190%20%C4%90%C6%B0%E1%BB%9Dng%20%C4%90%E1%BA%A1i%20M%E1%BB%97%2C%20H%C3%A0%20%C4%90%C3%B4ng%2C%20H%C3%A0%20N%E1%BB%99i">Chỉ đường đến kho đá</a></article>
-    </div>
-    <div class="base">
-      <img src="img/logo-trang.webp" alt="Chương Tiến Granite" loading="lazy" width="560" height="271">
-      <nav aria-label="Liên kết cuối trang"><a href="https://chuongtiengranite.com/gioi-thieu/">Giới thiệu</a><a href="https://chuongtiengranite.com/tin-tuc/">Tin tức</a><a href="https://chuongtiengranite.com/chinh-sach-bao-mat/">Chính sách</a><a href="https://www.facebook.com/chuongtiengranite">Facebook</a><a href="mailto:chuongtiengranite@gmail.com">chuongtiengranite@gmail.com</a></nav>
-    </div>
+    <p>Tư vấn, khảo sát tận nơi tại Hải Phòng và Hà Nội.</p>
+    <a class="tel" href="tel:0772246079">0772.246.079</a>
   </div>
+  <div class="fcol"><h3>Showroom</h3><p>6 Nguyễn Văn Linh, Lạch Tray, Lê Chân, Hải Phòng</p><h3>Kho đá</h3><p>190 Đường Đại Mỗ, Hà Đông, Hà Nội<br>Đối diện cây xăng số 68</p></div>
+  <div class="fcol"><h3>Liên hệ</h3><p><a href="https://zalo.me/0772246079" target="_blank" rel="noopener">Zalo 0772.246.079</a><br><a href="mailto:chuongtiengranite@gmail.com">chuongtiengranite@gmail.com</a><br><a href="https://www.facebook.com/chuongtiengranite" target="_blank" rel="noopener">Facebook</a></p></div>
+  <img src="anh/logo-trang.webp" alt="" width="480" height="232" loading="lazy">
 </footer>
-
-<dialog id="dlg" aria-labelledby="d-name">
-  <img id="d-img" src="data:," alt="">
-  <div class="d-bar"><div><h2 id="d-name"></h2><p id="d-kind"></p></div>
-    <div class="acts"><button class="btn" id="d-try" type="button">Thử trong 3D</button><a class="btn line" href="https://zalo.me/0772246079" target="_blank" rel="noopener">Hỏi giá qua Zalo</a><a class="lnk" id="d-url" href="#">Trang sản phẩm</a></div></div>
-  <button class="x" id="d-x" type="button" aria-label="Đóng"></button>
-</dialog>
+<div class="toast" id="toast" role="status"></div>
+<dialog id="xem" aria-label="Xem công trình"></dialog>
 </div>
-<script src="stones.js"></script>
-<script src="app.js"></script>
+<script src="du-lieu.js"></script>
+<script src="trang.js"></script>
 </body>
 </html>
