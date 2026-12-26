@@ -6,6 +6,7 @@ Các bản demo trang chủ cho website **Chương Tiến Granite** — chuyên 
 |---|---|
 | `index.html` | Demo 1 — Luxury tối, serif cổ điển (Playfair Display), hero phiến đá 3D lơ lửng |
 | `demo2.html` | Demo 2 — Editorial sáng, typography lớn (Fraunces + Space Grotesk), accordion dịch vụ, carousel kéo tay, slider so sánh đá thô/bóng, thẻ dự án xếp chồng khi cuộn |
+| `demo3.html` | Demo 3 — Clean & wow: nền trắng/sáng chủ đạo, bố cục bento grid hiện đại (kiểu SaaS cao cấp), hero với card nổi bồng bềnh, nav dạng pill nổi, viền gradient xoay ở CTA |
 
 ## Đặc điểm
 
