@@ -164,6 +164,7 @@ html{scroll-behavior:smooth;scroll-padding-top:70px}body{margin:0}
   #ct .hero h1{font-size:clamp(38px,11.6vw,64px)}#ct .hero-text>p{font-size:16px;margin:16px 0 18px}
   #ct .hero::after{background:linear-gradient(0deg,rgba(4,22,14,.88) 20%,rgba(4,22,14,.5) 60%,transparent 85%),linear-gradient(rgba(4,22,14,.5),transparent 16%)}
   #ct .hero::before{background:linear-gradient(0deg,rgba(255,255,255,.94) 25%,rgba(255,255,255,.7) 60%,transparent 88%),linear-gradient(rgba(255,255,255,.75),transparent 16%)}
+  #ct .pick{width:100%}#ct .pick>div{gap:7px}#ct .pick button{flex:0 1 52px}
   #ct .grid{grid-template-columns:repeat(2,1fr)}#ct .slab{aspect-ratio:1}#ct .slab .nm{font-size:14px;padding:6px 10px;max-width:100%}#ct .slab .t3{display:none}
   #ct .s-top{flex-direction:column;align-items:flex-start;padding-block:22px 18px}#ct .seg button{padding-inline:14px}#ct .s-bot{grid-template-columns:minmax(0,1fr);gap:0}#ct .strip button{flex-basis:58px;height:70px}
   #ct .panels{flex-direction:column;height:auto;min-height:0}#ct .panels a{flex:none;height:34vw;min-height:130px}#ct .panels a.on{height:62vw}#ct .panels a{transition:height .7s var(--e)}#ct .panels a:not(.on) span{transform:none}
