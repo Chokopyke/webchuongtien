@@ -1,4 +1,4 @@
-"""Đóng gói thư mục demo4/ thành một file ../demo4.html (ảnh, CSS, JS nhúng sẵn).
+"""Đóng gói thư mục docs/ thành một file ../demo4.html (ảnh, CSS, JS nhúng sẵn).
 studio.js được build từ studio.src.js: npx esbuild studio.src.js --bundle --minify --format=iife --outfile=studio.js (cần three@0.170.0)"""
 import base64,json,pathlib,re
 d=pathlib.Path(__file__).parent;rd=lambda n:(d/n).read_text(encoding='utf-8')
